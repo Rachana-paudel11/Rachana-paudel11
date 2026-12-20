@@ -5,8 +5,7 @@
 - 💼 Plugin Developer Intern at Dearhive
 - 🛠️ Building WordPress plugins and Magento extensions
 - 🌐 Passionate about Full Stack Development and Software Engineering
-- 💡 Exploring AI/ML, SaaS development, and system design
-- 🌱 Growing through open-source contributions and real-world projects
+- 💡 Exploring AI/ML
 - 🧠 Curious about how technology works behind the scenes
 - 🎯 Focused on building scalable, meaningful software solutions
 - ⚡ Fun fact: I don't just use technology — I like understanding how it's built.
